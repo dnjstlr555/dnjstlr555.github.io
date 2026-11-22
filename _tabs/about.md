@@ -19,12 +19,15 @@ I’m Wonsik Oh, an undergraduate student in the Department of Artificial Intell
 
 ## Research Experience
 
-- **POSTECH**, Research Intern, Prof. Sang-Woo Mo ([MOAI Lab](https://moai.postech.ac.kr/)) - 2026/10 ~ (ongoing)
+- **POSTECH**, Master's student, Prof. Sang-Woo Mo ([MOAI Lab](https://moai.postech.ac.kr/)) - 2026/10 ~ (ongoing)
 - **KAIST**, Research Intern, Prof. Sung-Ho Jo - 2026/07 ~ 2026/09
 - **Korea Univ.**, Research Intern, Prof. Tae-Eui Kam - 2025/12 ~ 2026/02
 - **CUK**, Undergraduate Researcher, Prof. Dong-Hwa Jeong ([Brain Lab](https://sites.google.com/view/cukbrain)) - 2021/12 ~ (ongoing)
 
 ## Education
+
+POSTECH, M.S. in Artificial Intelligence Transformation (AX)
+: (2027/03) ~
 
 The Catholic University of Korea, B.S. in Artificial Intelligence
 : 2021/03 ~ (2027/02)
@@ -41,7 +44,7 @@ Efficient Graph 3D Convolution Network for Interpretable Cross-subject Rehabilit
 : Under Review (Preprint at SSRN)
 
 Subject-Aware Contrastive Alignment of Speech and Text for Depression Detection
-: 2026 IEEE-EMBS International Conference on Biomedical and Health Informatics - Abstracts (2026/12/14)
+: 2026 IEEE-EMBS International Conference on Biomedical and Health Informatics (2026/12/14)
 
 Large Language Models in Adverse Drug Reaction Detection and Pharmacovigilance: A Systematic Review of Current Applications, Challenges, and Future Directions
 : MDPI Diagnostics (2026/08/01)
